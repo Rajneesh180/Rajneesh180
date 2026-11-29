@@ -1,67 +1,64 @@
+
 <img alt="Earth at night, photographed from orbit" src="https://images.weserv.nl/?url=ssl:raw.githubusercontent.com/Rajneesh180/Rajneesh180/main/nasa-Q1p7bh3SHj8-unsplash.jpg&w=1500&h=300&fit=cover&a=attention&output=webp&q=82" width="100%"/>
 
 # Rajneesh Chaudhary
 
-**Backend & Distributed Systems Engineer** &nbsp;·&nbsp; CNCF Contributor (Kubernetes · OpenTelemetry · Jaeger)
+**Software Engineer** · Open Source Contributor · Competitive Programmer
 
-Graduated IT @ IIIT Gwalior. I build Kubernetes-native services, observability tooling, and GenAI retrieval systems — infrastructure that has to hold up in production.
+B.Tech. Information Technology @ IIIT Gwalior '26
 
-[![Open to roles](https://img.shields.io/badge/Open%20to-Backend%20%2F%20Infra%20Roles%202026-2ea44f?style=flat-square)](#)
+I'm interested in how software is designed, how systems work under the hood, and how algorithms can solve real-world engineering problems. I work across software development, distributed systems, and applied AI, with an emphasis on reliable implementations.
+
+Previously a Software Engineering Co-op Intern at AlgoUniversity.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajneesh-chaudhary-37632a1b7)
 &nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajneesh-chaudhary-37632a1b7)
-&nbsp;
-[![LeetCode](https://img.shields.io/badge/LeetCode-0d1117?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/rehsaan90)
+[![LeetCode](https://img.shields.io/badge/LeetCode-282828?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/rajneesh190)
 
 ---
 
-## Open Source — CNCF
+## Open Source
 
-Merged contributions to Kubernetes, OpenTelemetry, and Jaeger — work that ships in production across cloud-native deployments.
+I contribute to cloud-native open-source projects, working on concurrency, resource management, and software reliability.
 
-| Project | PR | Contribution |
-|---|---|---|
-| **Kubernetes** | [`#137398`](https://github.com/kubernetes/kubernetes/pull/137398) | Goroutine hot-loop fix in `client-go` `StartEventWatcher` — merged into **v1.36** |
-| **Kubernetes** | [`#137999`](https://github.com/kubernetes/kubernetes/pull/137999) | Fix for kubelet cgroup-resize nil-pointer panic |
-| **OpenTelemetry** | [`#46506`](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/46506) | Parse-time AST constant folding for pure OTTL functions — removes redundant per-datapoint evaluation in the collector hot path |
-| **Jaeger** | [contributions](https://github.com/jaegertracing/jaeger/pulls?q=is%3Apr+author%3ARajneesh180) | MaxTraceSize OOM safeguard · API v3 limit/attribute filtering · OTTL delete-matching-values |
-
-## Experience
-
-**SDE Intern — AlgoUniversity (YC S21)** &nbsp;·&nbsp; May–Jul 2025 &nbsp;·&nbsp; Hyderabad
-
-- Built a cloud-native online judge on Kubernetes serving 50+ daily users
-- Redis Streams evaluation pipeline — **5× throughput** over the sequential baseline
-- Per-submission sandboxing with Docker + cgroups + SECCOMP; JWT / OAuth 2.0 / RBAC auth; zero-downtime CI/CD on AWS
-
-## Projects
-
-| Project | Summary |
+| Project | Contribution |
 |---|---|
-| **[GitLab Knowledge AI](https://github.com/Rajneesh180/gitlab-knowledge-ai)** | Production RAG over the GitLab Handbook — dual-path **FAISS + BM25** with reciprocal rank fusion, **Llama 3.3 70B** via Groq, heading-aware chunking, sub-200 ms retrieval with no external calls in the search path |
-| **[API Health Monitor](https://github.com/Rajneesh180/api-health-monitor)** | Concurrent endpoint health-checker in pure **Go** — retry logic, timeout propagation, bounded-latency execution under load, zero external dependencies |
-| **[Premium Online Judge](https://github.com/Rajneesh180/Premium-Online-Judge)** | Full-stack competitive-programming platform — Kubernetes-native, Redis Streams eval pipeline, Docker + cgroups + SECCOMP sandboxing, live contests and leaderboards |
+| **Kubernetes** | [#137398](https://github.com/kubernetes/kubernetes/pull/137398) — Fixed a goroutine hot-loop during event watcher shutdown and added regression coverage. |
+| **OpenTelemetry** | [#47152](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/47152) — Introduced background cleanup of expired Prometheus metrics to address memory accumulation. |
 
-## Tech Stack
+[Explore my upstream pull requests →](https://github.com/pulls?q=is%3Apr+author%3ARajneesh180)
 
-| | |
+## Selected Work
+
+A few projects I've built while exploring different areas of software engineering.
+
+| Project | What it explores |
 |---|---|
-| **Languages** | Go · Python · C++ · TypeScript |
-| **Infra & Cloud** | Kubernetes · Docker · Terraform · AWS · Linux |
-| **Backend & Data** | Node.js · FastAPI · Redis · PostgreSQL · MongoDB |
-| **Observability** | OpenTelemetry · Jaeger · Grafana |
+| [**Premium Online Judge**](https://github.com/Rajneesh180/Premium-Online-Judge) | Full-stack development, asynchronous job processing, and containerized code execution. |
+| [**Financial Records API**](https://github.com/Rajneesh180/finance-backend) | API design, authentication, authorization, PostgreSQL, and automated testing in Go. |
+| [**ParkSight**](https://github.com/Rajneesh180/parksight) | Algorithmic optimization, geospatial data, and empirical evaluation using real-world datasets. |
+| [**API Health Monitor**](https://github.com/Rajneesh180/api-health-monitor) | Concurrency, timeouts, retries, and endpoint monitoring in Go. |
 
 ## Competitive Programming
 
-LeetCode **Knight** &nbsp;·&nbsp; 1200+ solved &nbsp;·&nbsp; Flipkart GRiD Round 3 &nbsp;·&nbsp; AlgoUniversity Camp top 0.5% nationally
+**LeetCode Knight** · 1,400+ problems solved · 400+ Hard problems
 
-## Research
+- Biweekly Contest 195 — Rank 77.
 
-*UAV-Assisted Obstacle-Aware Data Collection for Resource-Constrained IoT Networks* — B.Tech thesis (Dr. Ankur Jaiswal). Deep RL (PPO over a D3QN baseline) for energy-constrained UAV path planning across IoT sensor fields, with dominating-set coverage compression and visibility-graph routing.
+[View my LeetCode profile and current statistics →](https://leetcode.com/u/rajneesh190)
 
-## GitHub Activity
+## Languages & Tools
 
-<img alt="Contribution graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rajneesh180&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" />
+| Category | Technologies |
+|---|---|
+| **Languages** | C++ · Go · Python · Java · JavaScript · TypeScript · SQL |
+| **Development** | React · Node.js · Express.js · FastAPI |
+| **Data** | PostgreSQL · MongoDB · Redis |
+| **Infrastructure** | Linux · Docker · Kubernetes · AWS · Git |
+| **Interests** | Algorithms · System Design · Open Source · Applied AI |
 
 ---
 
-**Open to backend & infrastructure roles, 2026** &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/rajneesh-chaudhary-37632a1b7)
+Open to full-time Software Engineer (SWE / SDE) opportunities.
+
+[Let's connect on LinkedIn](https://linkedin.com/in/rajneesh-chaudhary-37632a1b7)
