@@ -7,8 +7,6 @@
 
 B.Tech. Information Technology @ IIIT Gwalior '26
 
-I'm interested in how software is designed, how systems work under the hood, and how algorithms can solve real-world engineering problems. I work across software development, distributed systems, and applied AI, with an emphasis on reliable implementations.
-
 Previously a Software Engineering Co-op Intern at AlgoUniversity.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajneesh-chaudhary-37632a1b7)
